@@ -1,0 +1,51 @@
+# CodeIgniter 4 specific files
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+!/writable/cache/index.html
+!/writable/logs/index.html
+!/writable/session/index.html
+!/writable/uploads/index.html
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Composer
+/vendor/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Node modules (if using npm)
+node_modules/
+
+# System files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# PHP Storm
+.phpstorm.meta.php
+_ide_helper.php
+
+# Testing
+/phpunit.xml
+/tests/_output/*
+/.phpunit.result.cache
+
+# Build files
+/build/
+
+# Backup files
+*.sql.backup
+*.sql.bak
